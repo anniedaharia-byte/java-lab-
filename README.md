@@ -3,7 +3,7 @@
 
 ## Student Information
 
-- **Name:** Abhishek Sharma
+- **Name:** Annie Daharia
 - **Course:** Bachelor of Computer Applications (BCA)
 - **Semester:** III
 - **Specialization:** Cloud Technology & Information Security
@@ -69,7 +69,7 @@ For JDBC experiments, MySQL and MySQL Connector/J are required.
 
 ## 👨‍💻 Author
 
-**Abhishek Sharma**
+**Annie Daharia**
 
 BCA | Semester III | ITM University, Raipur
 
